@@ -1,3 +1,6 @@
+## Build libs
+Run `BuildLibs.bat` from the `build` folder. Compiled libs are located in `bin` in the main repo folder.
+
 # FidelityFX Super Resolution 2.2 (FSR 2.2.1)
 
 Copyright (c) 2023 Advanced Micro Devices, Inc. All rights reserved.
